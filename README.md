@@ -80,8 +80,8 @@ Abra `http://127.0.0.1:8000` para visualizar a aplicação.
 ## Deploy em Produção
 
 A aplicação encontra-se hospedada em nuvem no Render e pode ser acessada diretamente pelo navegador:
-- **Acesso:** [Deploy](https://instituto-beija-flor.onrender.com)
-- *Nota:* Por utilizar uma instância gratuita no Render, o primeiro acesso após um período de inatividade pode levar cerca de 50 segundos para reativar o servidor.
+- Acesso: [Deploy](https://instituto-beija-flor.onrender.com)
+- Nota: Por utilizar uma instância gratuita no Render, o primeiro acesso após um período de inatividade pode levar cerca de 50 segundos para reativar o servidor.
 
 ## Contribuição
 Este repositório é exclusivo para fins acadêmicos.
