@@ -40,7 +40,7 @@ Instituto-Beija-Flor/
 
 1. Clone o repositório:
 ```bash
-git clone [https://github.com/GuilhermeCDSx/Instituto-Beija-Flor.git](https://github.com/GuilhermeCDSx/Instituto-Beija-Flor.git)
+git clone https://github.com/GuilhermeCDSx/Instituto-Beija-Flor.git
 cd Instituto-Beija-Flor
 ```
 
@@ -80,7 +80,7 @@ Abra `http://127.0.0.1:8000` para visualizar a aplicação.
 ## Deploy em Produção
 
 A aplicação encontra-se hospedada em nuvem no Render e pode ser acessada diretamente pelo navegador:
-- **URL da Aplicação:** [https://instituto-beija-flor.onrender.com](https://instituto-beija-flor.onrender.com)
+- **Acesso:** [Deploy](https://instituto-beija-flor.onrender.com)
 - *Nota:* Por utilizar uma instância gratuita no Render, o primeiro acesso após um período de inatividade pode levar cerca de 50 segundos para reativar o servidor.
 
 ## Contribuição
